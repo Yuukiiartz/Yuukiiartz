@@ -1,5 +1,5 @@
-## Hi there 👋
-
+## 🌷 Hi, I'm YUUKI!
+<img src=https://i.ibb.co/hJgJ2MYB/YUUKIARTZ.png" width="100%">
 <!--
 **Yuukiiartz/Yuukiiartz** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
 
