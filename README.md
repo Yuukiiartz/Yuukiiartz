@@ -1,4 +1,4 @@
-# ˚₊‧꒰ა ♡ ໒꒱ ‧₊˚ Yuuki
+# ˚₊‧꒰ა ♡ ໒꒱ ‧₊˚ YuukiiArtz
 
 > ✦ just a little artist floating around the internet ✦
 
@@ -23,8 +23,11 @@
 ### 🌸 currently
 
 🎨 drawing → commissions ████████░░ 80% 
+
 🎮 playing → Roblox / Ponytown   ██████░░░░ 60%
+
 💭 listening → random playlists   ██████░░░░ 60%
+
 💤 sleeping ███░░░░░░░ 30%
 
 ### ✦ fun facts
