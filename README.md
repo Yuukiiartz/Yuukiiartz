@@ -17,7 +17,7 @@
 ### 🎀 my links
 
 ♡ [Artistree](https://artistree.io/yuukiartz)  
-♡ [StrawPage](https://yuukiartz.straw.page)  
+♡ [StrawPage](https://yuukiiartz.straw.page)  
 ♡ [Ko-fi](https://ko-fi.com/yuukiartz0607/commissions)
 ♡ [Atabook](yuukiiartz.atabook.org)
 
